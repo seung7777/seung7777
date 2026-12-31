@@ -1,0 +1,50 @@
+name: Grow my constellation
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/orbit.yml']
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: git-orbit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  orbit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: mowhry/git-orbit@432084c00971ba37ef41d179656b33abaf82f56d # v1.4.1
+        with:
+          username: ${{ github.repository_owner }}
+          output-dir: output
+          preset: interstellar
+          body: pulsar
+          satellites: ufo
+          colors: gold
+          theme: midnight
+          sky: nebula
+          orbits: none
+      - name: Save the constellation
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- output/orbit.svg output/orbit-static.svg output/.orbit-state
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: grow my constellation'
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase && git push && exit 0
+              sleep 2
+            done
+            exit 1
+          fi
