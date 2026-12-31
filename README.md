@@ -17,6 +17,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+<p align="center"><img src="assets/pixel-cat.svg" width="52" height="52" alt="会眨眼的冰蓝像素猫" /></p>
+
 <p><img src="assets/pixel-divider.svg" width="800" alt="" /></p>
 
 [![My GitHub constellation](output/orbit.svg)](https://mowhry.github.io/git-orbit/)
