@@ -1,7 +1,3 @@
-<h1 align="center">开源项目 · AI 创作 · 网页交互</h1>
-
-<p align="center">喜欢逛 GitHub，收藏那些有巧思、能亲手玩一玩的项目。</p>
-
 <!--
 **seung7777/seung7777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -17,7 +13,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<p><img src="assets/pixel-orbit-banner.svg" width="800" alt="Pixel Orbit：午夜蓝城市与眨眼像素猫" /></p>
+<p><img src="assets/pixel-orbit-banner.svg" width="800" alt="Pixel Orbit：开源项目 · AI 创作 · 网页交互" /></p>
+
+<p align="center">喜欢逛 GitHub，收藏那些有巧思、能亲手玩一玩的项目。</p>
 
 <p><img src="assets/pixel-divider.svg" width="800" alt="" /></p>
 
