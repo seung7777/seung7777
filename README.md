@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<p align="center"><img src="assets/pixel-cat.svg" width="52" height="52" alt="会眨眼的冰蓝像素猫" /></p>
+<p><img src="assets/pixel-orbit-banner.svg" width="800" alt="Pixel Orbit：午夜蓝城市与眨眼像素猫" /></p>
 
 <p><img src="assets/pixel-divider.svg" width="800" alt="" /></p>
 
