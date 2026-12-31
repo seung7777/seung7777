@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<p><img src="assets/pixel-orbit-banner.svg" width="800" alt="Pixel Orbit：开源项目 · AI 创作 · 网页交互" /></p>
+<p><img src="assets/pixel-orbit-banner-zh.svg" width="800" alt="Pixel Orbit：开源项目 · AI 创作 · 网页交互" /></p>
 
 <p align="center">喜欢逛 GitHub，收藏那些有巧思、能亲手玩一玩的项目。</p>
 
