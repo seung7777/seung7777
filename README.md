@@ -20,5 +20,3 @@ Here are some ideas to get you started:
 <p><img src="assets/pixel-divider.svg" width="800" alt="" /></p>
 
 [![My GitHub constellation](output/orbit.svg)](https://mowhry.github.io/git-orbit/)
-
-<p><img src="assets/capsule-footer.svg" width="800" alt="" /></p>
