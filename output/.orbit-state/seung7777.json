@@ -1,14 +1,14 @@
 {
   "version": 1,
   "username": "seung7777",
-  "fetchedAt": "2027-01-01T11:30:03.993Z",
+  "fetchedAt": "2027-01-02T10:38:06.203Z",
   "activity": {
     "commits": 105,
     "pullRequests": 43,
     "reviews": 0,
     "privateContributions": 0,
     "starsReceived": 0,
-    "accountAgeDays": 104,
-    "currentStreak": 1
+    "accountAgeDays": 105,
+    "currentStreak": 0
   }
 }
